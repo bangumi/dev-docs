@@ -5130,6 +5130,16 @@
               }
             }
           },
+          "403": {
+            "description": "账号被要求重置密码",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
           "429": {
             "description": "失败次数太多，需要过一段时间再重试",
             "headers": {
