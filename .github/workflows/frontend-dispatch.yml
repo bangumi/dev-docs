@@ -1,7 +1,7 @@
 name: Fronend Dispatch
 on:
   push:
-    paths: [ 'api.yaml' ]
+    paths: [ 'api.json' ]
 
 jobs:
   dispatch:
