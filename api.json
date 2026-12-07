@@ -16958,6 +16958,24 @@
             "name": "until",
             "required": false,
             "description": "max timeline id to fetch from"
+          },
+          {
+            "schema": {
+              "$ref": "#/components/schemas/TimelineCat"
+            },
+            "in": "query",
+            "name": "cat",
+            "required": false
+          },
+          {
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "in": "query",
+            "name": "type",
+            "required": false,
+            "description": "时间线子类型（需配合 cat 使用）。cat=1 时：0=神秘的行动 1=注册 2=添加好友 3=加入小组 4=创建小组 5=加入乐园；cat=5 时：0=更新签名 1=吐槽 2=修改昵称"
           }
         ],
         "security": [
@@ -18547,6 +18565,24 @@
             "name": "until",
             "required": false,
             "description": "max timeline id to fetch from"
+          },
+          {
+            "schema": {
+              "$ref": "#/components/schemas/TimelineCat"
+            },
+            "in": "query",
+            "name": "cat",
+            "required": false
+          },
+          {
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "in": "query",
+            "name": "type",
+            "required": false,
+            "description": "时间线子类型（需配合 cat 使用）。cat=1 时：0=神秘的行动 1=注册 2=添加好友 3=加入小组 4=创建小组 5=加入乐园；cat=5 时：0=更新签名 1=吐槽 2=修改昵称"
           },
           {
             "schema": {
